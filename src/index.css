@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 95%;
+    --foreground: 160 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 10% 10%;
+
+    --primary: 155 100% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 72 100% 50%;
+    --secondary-foreground: 160 10% 10%;
+
+    --muted: 40 15% 90%;
+    --muted-foreground: 160 5% 40%;
+
+    --accent: 72 100% 50%;
+    --accent-foreground: 160 10% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 15% 85%;
+    --input: 160 15% 85%;
+    --ring: 155 100% 35%;
+
+    --radius: 0.75rem;
+
+    --road: 0 0% 15%;
+    --road-line: 48 100% 50%;
+    --lime: 72 100% 50%;
+    --emerald: 155 100% 35%;
+    --lavender: 270 60% 75%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 155 100% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 72 100% 50%;
+    --sidebar-accent-foreground: 160 10% 10%;
+    --sidebar-border: 160 15% 85%;
+    --sidebar-ring: 155 100% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--emerald)), hsl(var(--lime)));
+  }
+}
